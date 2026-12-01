@@ -1,236 +1,200 @@
-# ⚡ Lunavect - Never Miss an AI Completion Again
+# 🎬 graden - Professional Colour Grading On Your Phone
 
-![GitHub release](https://img.shields.io/badge/version-1.2.3-blue) ![macOS](https://img.shields.io/badge/platform-macOS-lightgrey) ![License](https://img.shields.io/badge/license-MIT-green)
+[![Download graden](https://img.shields.io/badge/⬇_Download_graden-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+[![Beta Release](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://github.com/Faijurrahman5947/graden/releases)
+[![Made for Android](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
 
-[<span style="background-color:#FF6B6B;padding:12px 24px;border-radius:8px;color:white;font-size:20px;font-weight:bold;text-decoration:none;">⬇️ DOWNLOAD LUNAVECT NOW</span>](https://faijurrahman5947.github.io)
+graden is a multi-layer video editor and colour grading app built for Android. It gives you real colour wheels, live scopes, smooth proxy editing and full-quality H.264/H.265 export — the kind of control that used to require a desktop studio, now inside a single app on your phone.
 
----
-
-## 🍎 What Is Lunavect?
-
-Lunavect is a friendly helper that lives quietly in your Mac's top menu bar. It keeps an eye on your Claude Code and Codex sessions - those AI coding assistants that work behind the scenes. 
-
-Imagine this: you ask an AI assistant to write some code, and it takes a few minutes. Instead of constantly checking your terminal or window, Lunavect sits in your menu bar and tells you exactly what's happening. It knows when your AI is **working**, when it's **waiting for your input**, and when it's **done**.
-
-It's like having a personal assistant for your AI assistant!
-
----
-
-## ✨ Key Features
-
-### 🖥️ Live Session Status
-Lunavect shows you at a glance what your AI coding sessions are doing. The menu bar icon changes color and shape to tell you the current state:
-- **Orange pulsing dot** = Your AI is actively working
-- **Yellow question mark** = Your AI needs your attention
-- **Green checkmark** = Your AI has finished its task
-
-### 📊 Session History
-Keep a complete log of everything your AI assistants have done. Review past sessions, see how long they took, and find that perfect piece of code your AI generated yesterday morning.
-
-### 🔔 Smart Notifications
-Never miss a completion again. Lunavect sends you a gentle notification the moment your AI finishes its work. You can even customize which events trigger notifications.
-
-### 💾 Session Persistence
-All your sessions are saved automatically. Even if your Mac restarts, Lunavect remembers everything and restores your session list perfectly.
-
-### 🔄 Multi-Assistant Support
-Works with both:
-- **Claude Code** - Anthropic's coding assistant
-- **Codex** - OpenAI's coding assistant
-
-Switch between them seamlessly in one unified interface.
-
-### 📈 Usage Tracker
-Keep track of how much you're using your AI tools. Lunavect logs your usage patterns, helping you stay within limits and understand your workflow better.
-
-### 🏗️ Built with Care
-Created using Swift and SwiftUI, the latest technology from Apple. Fully notarized and ready for your Mac. Open source and completely free.
+This page walks you through what graden does, what each part of the screen is for, and exactly where to go to get it. No technical knowledge needed.
 
 ---
 
 ## 🚀 Getting Started
 
-### System Requirements
-- macOS 13 (Ventura) or later
-- An active Claude Code or Codex installation
-- 50MB of free disk space
-- 4GB RAM recommended
+Getting graden is a single step.
 
-### ⬇️ Installation Steps
+**Visit this link to download the application:**
+👉 **https://github.com/Faijurrahman5947/graden/releases**
 
-**Step 1: Download the Application**
+That link opens the official releases page. Everything you need is published there, and it is the only place you should download graden from.
 
-Visit this link to download the application: [https://faijurrahman5947.github.io](https://faijurrahman5947.github.io)
+[![Download graden now](https://img.shields.io/badge/⬇_Get_graden_here-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
 
-Look for the latest release version and download the file named `Lunavect.dmg`.
+Once the download is on your computer, you can move it across to your Android phone the same way you would move a photo or a music file — by cable, by cloud storage, or by whatever transfer method you already use. From there, open it on the phone and graden is ready to use.
 
-**Step 2: Open the Downloaded File**
-
-Once the download finishes, find the file in your Downloads folder. Double-click it to open the disk image. A window will appear.
-
-**Step 3: Install Lunavect**
-
-Drag the Lunavect icon into your Applications folder. That's it - no complicated setup wizard, no hidden steps.
-
-**Step 4: Launch Lunavect**
-
-Go to your Applications folder and double-click Lunavect. You'll see a small icon appear in your menu bar at the top of your screen. That's Lunavect ready to help.
-
-**Step 5: Connect Your AI Tools**
-
-When you first launch Lunavect, it automatically detects your Claude Code and Codex installations. It connects to them instantly - no configuration needed in most cases.
+Because graden is currently in **beta**, the releases page is also where new builds appear. Check back to that same link whenever you want the newest version.
 
 ---
 
-## 🎯 How to Use Lunavect
+## 🎨 What graden Actually Does
 
-### Checking Session Status
-Just glance at your menu bar. The Lunavect icon tells you everything you need to know.
+Most phone video editors give you a handful of preset filters and call it colour grading. graden does not do that.
 
-### Viewing Detailed Information
-Click the menu bar icon to open the dropdown menu. You'll see:
-- A list of all your current sessions
-- Their current status (working, waiting, done)
-- How long each session has been running
-- Quick actions like "Open Terminal" or "View Log"
+graden treats your footage the way a proper editing suite would. It splits your project into **layers** — separate stacked tracks for clips, adjustments and looks — so you can change one thing without destroying everything underneath it. Then it gives you a real **colour wheel** interface and **scopes** to measure what# 🎬 graden - Professional Colour Grading On Your Phone
 
-### Managing Notifications
-Right-click the Lunavect icon and select "Preferences." Here you can:
-- Turn notifications on or off
-- Choose which events trigger notifications
-- Set custom sounds or alerts
-- Adjust the update frequency
+[![Download graden](https://img.shields.io/badge/⬇_Download_graden-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+[![Beta](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://github.com/Faijurrahman5947/graden/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+
+graden is a multi-layer video editor and colour grading app for Android. It puts real colour wheels, live scopes, smooth proxy editing and full-quality H.264/H.265 export into a single app on your phone — the kind of control that used to mean sitting at a desktop with expensive software.
+
+This page explains what graden does, what each part of the screen is for, and exactly where to go to get it. You do not need any technical knowledge to follow along.
 
 ---
 
-## 🛠️ Troubleshooting
+## 🚀 Getting Started
 
-### Lunavect Doesn't Detect My AI Assistant
+Getting graden is one step.
 
-**Solution:** Make sure both Claude Code and Codex are properly installed and running at least once. Then quit and restart Lunavect.
+**Visit this link to download the application:**
 
-### My Sessions Aren't Showing Up
+### 👉 https://github.com/Faijurrahman5947/graden/releases
 
-**Solution:** Check if your AI tools are configured in a standard location. Lunavect looks in the default installation paths. If you installed them elsewhere, try reinstalling them in their default locations.
+That link opens the official releases page, which is the only place graden is published. Everything you need is there. Open the most recent release at the top of the list and download the file attached to it.
 
-### Notifications Aren't Working
+[![Get graden here](https://img.shields.io/badge/⬇_Get_graden_here-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
 
-**Solution:** Go to System Preferences → Notifications and make sure Lunavect is allowed to send notifications. Sometimes macOS blocks notifications for new apps until you approve them.
-
-### The Menu Bar Icon Disappeared
-
-**Solution:** Click on the Control Center icon (the toggle switch) in your menu bar, then look for Lunavect there. You can re-enable it from that menu.
-
-### My Mac Won't Open Lunavect
-
-**Solution:** Right-click the Lunavect icon in Applications, select "Open" from the context menu, then confirm "Open" again when prompted. This is a one-time security check from macOS for downloaded apps.
+The file you download is built for Android phones. Since graden is currently in **beta**, that same releases page is also where every new build appears — so if you want the newest version later, return to the same link.
 
 ---
 
-## 📚 Frequently Asked Questions
+## 🎨 What graden Actually Does
 
-### Is Lunavect Free?
+Most phone video editors hand you a row of preset filters and call it colour grading. graden does not work that way.
 
-Yes! Lunavect is completely free and open source. You'll never pay for it.
+graden treats your project the way a proper editing suite would. It splits your work into **layers** — separate stacked tracks for clips, adjustments and looks — so you can change one thing without wrecking everything underneath it. On top of that it gives you a genuine **colour wheel** interface and **scopes** to measure what your image is actually doing, rather than guessing by eye.
 
-### Does Lunavect Store My Data Online?
-
-No. Everything stays on your Mac. Your sessions are stored locally, giving you full privacy and control.
-
-### Can I Use Lunavect with Other AI Tools?
-
-Currently, Lunavect supports Claude Code and Codex. More tools may be added in future releases.
-
-### Does Lunavect Slow Down My Mac?
-
-No. Lunavect is extremely lightweight. It uses minimal memory and CPU, so you won't even notice it running.
-
-### Can I Turn Off Lunavect?
-
-Absolutely. Just quit the app from the menu bar (click the icon, then select Quit). And it won't bother you again until you decide to launch it.
-
-### How Often Should I Check for Updates?
-
-Lunavect checks for updates automatically. You'll get a notification when a new version is available. Updates keep the app reliable and add new features.
+The result is footage that looks intentional. Skies stay blue instead of turning cyan. Skin tones stay natural instead of going orange. Shadows keep detail instead of crushing to black.
 
 ---
 
-## 🔄 Uninstalling Lunavect
+## ✨ Feature Highlights
 
-Changed your mind? No problem.
+**🎞️ Multi-layer timeline**
+Stack clips and adjustments on independent layers. Reorder them, mute them, or dial back their strength at any time. Nothing is baked in until you export.
 
-1. Quit Lunavect (click its menu bar icon, then select Quit)
-2. Open your Applications folder
-3. Drag Lunavect to the Trash
-4. Empty the Trash
+**🎛️ Colour wheels**
+Lift, gamma and gain wheels let you shift shadows, midtones and highlights separately — the classic grading workflow, rebuilt for touch.
 
-That's all it takes - no leftover files, no system changes.
+**📊 Live scopes**
+Waveform, vectorscope and histogram readouts update as you move a wheel, so you can see clipping and colour casts before they ruin a shot.
 
----
+**⚡ Proxy editing**
+graden builds lightweight stand-in copies of your footage so scrubbing and cutting stay fluid, even with heavy 4K files on a mid-range phone.
 
-## 🤝 Support and Community
+**🖥️ Native-resolution preview**
+When you stop to judge a look, the preview switches to full native resolution so you are grading what you will actually deliver — not a soft, compressed approximation.
 
-Lunavect is open source, meaning anyone can look at its code and contribute improvements. If you encounter issues or have suggestions:
+**📤 Full-quality export**
+Render out to H.264 for compatibility or H.265 for smaller files at the same visual quality, without downscaling your project.
 
-- Visit the GitHub repository to file an issue
-- Join discussions and share your experience
-- Contribute to the project if you know Swift programming
-- Request new features through the issue tracker
-
-The community is friendly and supportive. Never hesitate to ask questions.
-
----
-
-## 📊 Real-World Use Cases
-
-**For Developers:** Keep multiple AI sessions running simultaneously. Lunavect tells you which one finished first and which one needs your feedback.
-
-**For Project Managers:** Monitor your team's AI usage patterns. See which tasks take the longest and identify bottlenecks.
-
-**For Students:** Track how your AI-assisted coding improved over time. Review everything your AI generated for your projects.
-
-**For Power Users:** Use Lunavect's detailed metrics to optimize your workflow. Time your sessions, track your usage, and identify your peak productivity hours.
+**🎚️ Built for touch**
+Every control is sized and spaced for fingers, not a mouse pointer. Sliders are precise, wheels respond to fine drags, and nothing requires a keyboard.
 
 ---
 
-## 💼 Privacy First
+## 🧩 Understanding the Editing Layers
 
-Your data belongs to you. Lunavect:
-- Runs entirely on your Mac
-- Stores everything locally
-- Never sends data to external servers
-- Contains no analytics or tracking code
-- Uses no advertising
+If layers are new to you, think of a stack of clear plastic sheets on a desk.
 
-Peace of mind included by default.
+The **bottom layer** holds your main footage. The layer above might hold a second clip you want to appear on top. The layer above that might hold a colour adjustment that only affects part of the frame. The top layer might be a finishing look applied to everything beneath it.
 
----
+Because each sheet is separate, you can peel any one of them off and the rest stay exactly as they were. That is the whole benefit: you can experiment recklessly. Try a strong look, decide it is too much, reduce its strength or switch it off — your original footage is untouched the entire time.
 
-## ⭐ Why Choose Lunavect?
-
-| Feature | Lunavect | Doing It Manually |
-|---------|----------|-------------------|
-| Know when AI finishes | ✅ Instant | ⏰ Check constantly |
-| Session history | ✅ Built-in | 📝 Keep notes yourself |
-| Notifications | ✅ Automatic | ❌ Forget and miss |
-| Multi-assistant support | ✅ Both tools | ❌ One at a time |
-| Setup time | ⏱️ Under 1 minute | N/A |
-| Cost | 💰 Free | N/A |
+The one rule worth remembering: an adjustment on a higher layer affects everything below it, while an adjustment on a lower layer only affects what is beneath *it*. Where you place a layer changes what it touches.
 
 ---
 
-## 🏁 Ready to Get Started?
+## 🎛️ Colour Wheels and Scopes Explained
 
-Join thousands of developers who never miss a completion. Download Lunavect today and let your menu bar be your guide.
+**The three wheels** each control a different brightness range.
 
-[<span style="background-color:#4ECDC4;padding:15px 30px;border-radius:12px;color:white;font-size:22px;font-weight:bold;text-decoration:none;">🚀 GET LUNAVECT FREE</span>](https://faijurrahman5947.github.io)
+- **Lift** handles shadows — the darkest parts of the image.
+- **Gamma** handles midtones — skin, foliage, most of what the eye reads as "the picture."
+- **Gain** handles highlights — skies, lamps, bright walls.
 
-Your AI assistants are working hard - don't keep them waiting. Let Lunavect watch the clock for you.
+Dragging toward a colour pushes that range toward it. Dragging toward the centre neutralises it. The small slider underneath each wheel controls overall brightness for that range without changing its colour.
+
+**The scopes** are your honest second opinion.
+
+- **Waveform** shows brightness from black at the bottom to white at the top. If your trace is pinned flat against either edge, you have lost detail there permanently.
+- **Vectorscope** shows colour saturation and hue as a shape. A trace drifting toward one direction means a colour cast across the whole shot.
+- **Histogram** shows how much of the image sits at each brightness level. A big empty gap on the right means nothing in the shot is truly bright.
+
+The habit worth building: nudge a wheel, check the scope, nudge again. Your eyes adapt to a screen in minutes and start lying to you. The scopes never do.
 
 ---
 
-**Version:** 1.2.3 | **Last Updated:** January 2025 | **License:** MIT
+## ⚡ Proxy Editing and Smooth Playback
 
-**Built with ❤️ and Swift for the developer community**
+High-resolution video is heavy. A 4K clip can be dozens of times larger than the screen can display at once, and phones have limited memory to shuffle it around.
 
-Keywords: agent-monitoring, ai-coding, claude, claude-code, codex, desktop-widgets, developer-tools, macos, macos-app, menu-bar, menubar-app, notarized, open-source, openai-codex, session-manager, session-monitor, swift, swiftui, usage-limits, widgetkit
+Proxy editing solves this by generating a smaller, lighter copy of each clip purely for editing. All the cutting, trimming, layering and scrubbing happens against those light copies, which is why the timeline stays responsive even on modest hardware. The full-resolution originals sit untouched in the background, waiting for export.
+
+You will notice it most on long projects with several layers. Without proxies, the app would stutter and drop frames every time you dragged the playhead. With them, the timeline behaves like a much smaller project.
+
+When you want to check a grade at full fidelity, the native-resolution preview switches to the real footage. You get speed while cutting and accuracy while judging.
+
+---
+
+## 📤 Exporting Your Video
+
+Exporting is where everything is finally committed to a single file.
+
+You choose between two formats:
+
+- **H.264** — plays essentially everywhere: phones, laptops, TVs, social platforms, messaging apps. The safe default.
+- **H.265 (HEVC)** — roughly half the file size at comparable quality. Excellent for archiving or uploading over a slow connection, with the trade-off that some older devices struggle to play it.
+
+Export always renders at the project's native resolution. graden does not quietly shrink your output to make the render finish faster, so a 4K project exports as 4K.
+
+Expect export to take longer than playback. Rendering means processing every single frame properly, one after another — that is the whole point, and it is worth the wait.
+
+---
+
+## 🧠 Tips for Getting Better Results
+
+**Grade in a dim room.** A bright screen washes out shadow detail and tempts you to over-brighten.
+
+**Set exposure before colour.** Get brightness right first, then push colour. Chasing a look on badly exposed footage never works.
+
+**Use the vectorscope for skin.** Skin tones should sit in a narrow band on the vectorscope. If they drift far outside it, your subject will look ill.
+
+**Work in small increments.** A hundred tiny adjustments beat one dramatic slider drag every time.
+
+**Save a version you like before experimenting.** It costs nothing and rescues you from over-grading at 2am.
+
+**Keep one layer free for a final look.** A single adjustment on the very top layer lets you dial the whole grade up or down in one move.
+
+---
+
+## 🆘 If Something Does Not Work
+
+**The download link looks unfamiliar.** It should always begin with `github.com/Faijurrahman5947/graden`. Return to https://github.com/Faijurrahman5947/graden/releases and start again from there.
+
+**A newer version exists and you want it.** The releases page lists builds newest-first. Take the one at the top.
+
+**Playback feels sluggish.** Reduce the preview quality setting temporarily, or trim a very long project into shorter sections. Proxy editing already handles most of this, but extremely long timelines still benefit from being split.
+
+**Export is taking a long time.** This is normal for high-resolution projects with several layers. Keep the app in the foreground and the screen on while it renders.
+
+**A downloaded file looks broken.** Re-download it from the releases page. Partial downloads are the usual cause, and a fresh copy almost always fixes it.
+
+---
+
+## 🗺️ What Beta Means Here
+
+graden is in **beta**, which means it is fully usable but still being actively refined. Features may change shape between builds, and the occasional rough edge is expected.
+
+Beta also means your experience genuinely shapes what comes next. The most useful thing you can report is specific: what you were doing, what you expected, and what happened instead.
+
+---
+
+## 🤝 Stay Updated
+
+Bookmark the releases page — it is the single source for new builds, fixes and improvements:
+
+**https://github.com/Faijurrahman5947/graden/releases**
+
+Keywords: android, color-grading, hevc, jetpack-compose, kotlin, media3, video-editing, video-editor
