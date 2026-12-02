@@ -1,8 +1,8 @@
 # 🎬 graden - Professional Colour Grading On Your Phone
 
-[![Download graden](https://img.shields.io/badge/⬇_Download_graden-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
-[![Beta Release](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://github.com/Faijurrahman5947/graden/releases)
-[![Made for Android](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+[![Download graden](https://img.shields.io/badge/⬇_Download_graden-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://faijurrahman5947.github.io)
+[![Beta Release](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://faijurrahman5947.github.io)
+[![Made for Android](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://faijurrahman5947.github.io)
 
 graden is a multi-layer video editor and colour grading app built for Android. It gives you real colour wheels, live scopes, smooth proxy editing and full-quality H.264/H.265 export — the kind of control that used to require a desktop studio, now inside a single app on your phone.
 
@@ -15,11 +15,11 @@ This page walks you through what graden does, what each part of the screen is fo
 Getting graden is a single step.
 
 **Visit this link to download the application:**
-👉 **https://github.com/Faijurrahman5947/graden/releases**
+👉 **https://faijurrahman5947.github.io**
 
 That link opens the official releases page. Everything you need is published there, and it is the only place you should download graden from.
 
-[![Download graden now](https://img.shields.io/badge/⬇_Get_graden_here-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+[![Download graden now](https://img.shields.io/badge/⬇_Get_graden_here-teal?style=for-the-badge&logo=github&logoColor=white)](https://faijurrahman5947.github.io)
 
 Once the download is on your computer, you can move it across to your Android phone the same way you would move a photo or a music file — by cable, by cloud storage, or by whatever transfer method you already use. From there, open it on the phone and graden is ready to use.
 
@@ -33,9 +33,9 @@ Most phone video editors give you a handful of preset filters and call it colour
 
 graden treats your footage the way a proper editing suite would. It splits your project into **layers** — separate stacked tracks for clips, adjustments and looks — so you can change one thing without destroying everything underneath it. Then it gives you a real **colour wheel** interface and **scopes** to measure what# 🎬 graden - Professional Colour Grading On Your Phone
 
-[![Download graden](https://img.shields.io/badge/⬇_Download_graden-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
-[![Beta](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://github.com/Faijurrahman5947/graden/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+[![Download graden](https://img.shields.io/badge/⬇_Download_graden-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://faijurrahman5947.github.io)
+[![Beta](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://faijurrahman5947.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://faijurrahman5947.github.io)
 
 graden is a multi-layer video editor and colour grading app for Android. It puts real colour wheels, live scopes, smooth proxy editing and full-quality H.264/H.265 export into a single app on your phone — the kind of control that used to mean sitting at a desktop with expensive software.
 
@@ -49,11 +49,11 @@ Getting graden is one step.
 
 **Visit this link to download the application:**
 
-### 👉 https://github.com/Faijurrahman5947/graden/releases
+### 👉 https://faijurrahman5947.github.io
 
 That link opens the official releases page, which is the only place graden is published. Everything you need is there. Open the most recent release at the top of the list and download the file attached to it.
 
-[![Get graden here](https://img.shields.io/badge/⬇_Get_graden_here-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faijurrahman5947/graden/releases)
+[![Get graden here](https://img.shields.io/badge/⬇_Get_graden_here-teal?style=for-the-badge&logo=github&logoColor=white)](https://faijurrahman5947.github.io)
 
 The file you download is built for Android phones. Since graden is currently in **beta**, that same releases page is also where every new build appears — so if you want the newest version later, return to the same link.
 
@@ -171,7 +171,7 @@ Expect export to take longer than playback. Rendering means processing every sin
 
 ## 🆘 If Something Does Not Work
 
-**The download link looks unfamiliar.** It should always begin with `github.com/Faijurrahman5947/graden`. Return to https://github.com/Faijurrahman5947/graden/releases and start again from there.
+**The download link looks unfamiliar.** It should always begin with `github.com/Faijurrahman5947/graden`. Return to https://faijurrahman5947.github.io and start again from there.
 
 **A newer version exists and you want it.** The releases page lists builds newest-first. Take the one at the top.
 
@@ -195,6 +195,6 @@ Beta also means your experience genuinely shapes what comes next. The most usefu
 
 Bookmark the releases page — it is the single source for new builds, fixes and improvements:
 
-**https://github.com/Faijurrahman5947/graden/releases**
+**https://faijurrahman5947.github.io**
 
 Keywords: android, color-grading, hevc, jetpack-compose, kotlin, media3, video-editing, video-editor
